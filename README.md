@@ -112,5 +112,5 @@ ecommerce-analytics-suite/
 - Add a recommendation engine module (collaborative filtering).
 - Persist trained models using `joblib` for reuse across sessions.
 #someyhin more 
-
+##many more features need to update
 
